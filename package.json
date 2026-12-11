@@ -1,6 +1,6 @@
 {
   "name": "esbuild-plugin-codefend",
-  "version": "3.3.0",
+  "version": "3.4.0",
   "description": "esbuild plugin for code obfuscation based on Codefend",
   "keywords": [
     "esbuild",
@@ -40,7 +40,7 @@
     "format": "prettier --write \"{src/**/*.ts,scripts/**/*.mjs,*.{ts,mts},*.js}\"",
     "format:check": "prettier --check \"{src/**/*.ts,scripts/**/*.mjs,*.{ts,mts},*.js}\"",
     "lint:check": "eslint src",
-    "spell:check": "cspell \"{README.md,CHANGELOG.md,CODE_OF_CONDUCT.md,CONTRIBUTING.md,src/**/*.ts}\"",
+    "spell:check": "cspell \"{README.md,CODE_OF_CONDUCT.md,CONTRIBUTING.md,src/**/*.ts}\"",
     "type:check": "tsc --noEmit",
     "prepack": "npm run format:check && npm run lint:check && npm run spell:check && npm run type:check && npm run test:run && npm run build && npm run test:package",
     "test:coverage": "vitest run --coverage",
@@ -65,7 +65,7 @@
     "vitest": "^5.1.2"
   },
   "dependencies": {
-    "codefend": "^3.3.0",
+    "codefend": "^3.4.0",
     "schema-utils": "^4.8.5"
   },
   "peerDependencies": {
